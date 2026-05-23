@@ -23,6 +23,7 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Separator } from "@/components/ui/separator";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { clearSession, getStoredUser } from "@/features/auth/auth-storage";
 import { cn } from "@/lib/utils";
 
@@ -213,6 +214,7 @@ export function DashboardShell({ children }: DashboardShellProps) {
             </div>
           </div>
           <div className="flex items-center gap-2 shrink-0">
+            <ThemeToggle />
             <Button variant="ghost" size="icon" aria-label="Notifications" className="hidden sm:flex relative">
               <Bell className="size-4" />
               <span className="absolute top-1 right-1 size-2 bg-primary rounded-full" />
